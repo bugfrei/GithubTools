@@ -1,0 +1,31 @@
+# Node / SAP CAP
+node_modules/
+mta_archives/
+*.mtar
+gen/
+dist/
+coverage/
+default-env.json
+.cdsrc-private.json
+.env
+*.log
+
+# PowerShell
+TestResults/
+*.nupkg
+
+# Claude Code
+.claude/settings.local.json
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.nviminfo
+*~
+.idea/
+
+# Tools-Verwaltung: branchunabhängige Verwaltungsdateien (nicht versioniert)
+/.desc
+/.run
+/taskell.md
